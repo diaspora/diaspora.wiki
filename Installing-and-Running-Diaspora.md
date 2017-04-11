@@ -1,0 +1,1 @@
+Please see the new guides on [our official wiki](https://wiki.diasporafoundation.org/Installation).
